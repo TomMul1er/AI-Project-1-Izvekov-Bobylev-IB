@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+.env
+.env.*
+!.env.example
+
+.ipynb_checkpoints/
+
+.pytest_cache/
+
+*.db
+*.sqlite3
+
+.vscode/
+.idea/
+
+Thumbs.db
+.DS_Store
+Predefence + 4 checkpoint/ML/ml_data.pkl

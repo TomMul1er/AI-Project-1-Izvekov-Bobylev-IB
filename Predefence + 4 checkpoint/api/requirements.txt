@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+numpy
+scikit-learn==1.9.1
+joblib
+sqlalchemy
+python-jose[cryptography]
+python-dotenv
+psycopg[binary]
